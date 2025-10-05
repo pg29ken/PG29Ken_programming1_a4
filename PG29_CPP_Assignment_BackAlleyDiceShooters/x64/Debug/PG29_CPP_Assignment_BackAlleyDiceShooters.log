@@ -1,0 +1,8 @@
+﻿  Source.cpp
+C:\Users\kenar\source\repos\PG29_CPP_Assignment_BackAlleyDiceShooters\PG29_CPP_Assignment_BackAlleyDiceShooters\Bet.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'Source.cpp')
+  
+C:\Users\kenar\source\repos\PG29_CPP_Assignment_BackAlleyDiceShooters\PG29_CPP_Assignment_BackAlleyDiceShooters\Source.cpp(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\kenar\source\repos\PG29_CPP_Assignment_BackAlleyDiceShooters\PG29_CPP_Assignment_BackAlleyDiceShooters\Source.cpp(205,11): warning C4551: function call missing argument list
+C:\Users\kenar\source\repos\PG29_CPP_Assignment_BackAlleyDiceShooters\PG29_CPP_Assignment_BackAlleyDiceShooters\Source.cpp(244,12): warning C4551: function call missing argument list
+  PG29_CPP_Assignment_BackAlleyDiceShooters.vcxproj -> C:\Users\kenar\source\repos\PG29_CPP_Assignment_BackAlleyDiceShooters\x64\Debug\PG29_CPP_Assignment_BackAlleyDiceShooters.exe
